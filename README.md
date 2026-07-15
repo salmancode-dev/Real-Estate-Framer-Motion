@@ -1,16 +1,142 @@
-# React + Vite
+# 🏡 Real Estate Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Real Estate Landing Page built with **React**, **Vite**, **Tailwind CSS v4**, and **Framer Motion**. The project showcases premium properties with smooth animations, elegant layouts, and a responsive user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🌐 https://home-safe.netlify.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern Real Estate Landing Page
+- Fully Responsive Design
+- Smooth Animations with Framer Motion
+- Hero Section
+- Featured Properties
+- About Section
+- Services Section
+- Customer Testimonials
+- Contact Section
+- Reusable React Components
+- Fast Performance
+
+---
+
+## 🛠️ Tech Stack
+
+- React 19
+- Vite
+- Tailwind CSS v4
+- Framer Motion
+- JavaScript (ES6+)
+
+---
+
+## 📂 Project Structure
+
+```text
+src
+│
+├── assets
+├── components
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/salmancode-dev/Real-Estate-Framer-Motion.git
+```
+
+Navigate to the project
+
+```bash
+cd Real-Estate-Framer-Motion
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+Preview the production build
+
+```bash
+npm run preview
+```
+
+---
+
+## 📱 Responsive Design
+
+Optimized for:
+
+- 📱 Mobile
+- 📲 Tablet
+- 💻 Laptop
+- 🖥️ Desktop
+
+---
+
+## 🎯 Future Improvements
+
+- Property Search & Filters
+- Property Details Page
+- Favorites / Wishlist
+- Google Maps Integration
+- Contact Form Backend
+- Authentication
+- Property Booking
+- Dark Mode
+- SEO Optimization
+
+---
+
+
+
+---
+
+## 👨‍💻 Author
+
+**Salman Mughal**
+
+GitHub:
+https://github.com/salmancode-dev
+
+LinkedIn:
+https://www.linkedin.com/in/salman-imran-1818sz
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please give it a ⭐ on GitHub.
+
+---
+
+## 📄 License
+
+This project is created for learning and portfolio purposes.
